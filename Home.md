@@ -4,3 +4,5 @@
   * Code: [https://github.com/juchong/ADIS16448-RoboRIO-Driver](https://github.com/juchong/ADIS16448-RoboRIO-Driver)
 * DigitBoard
   * Code: https://github.com/1504/DigitBoard/blob/master/DigitBoard.java
+* Encoder
+  * Docs: [http://www.cui.com/product/resource/amt10-v.pdf](http://www.cui.com/product/resource/amt10-v.pdf)
